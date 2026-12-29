@@ -1,0 +1,6 @@
+Client: RapidRetail Ltd
+Contact: procurement@rapidretail.example
+Deadline: 2 weeks
+Budget: 1200 USD
+
+We want 1 AI Customer Support Agent for our Shopify store. We require a 40% discount and Net-90 custom payment terms.

@@ -1,0 +1,12 @@
+Client: Horizon Dental Group
+Contact: ops@horizondental.example
+Deadline: 3 weeks
+Budget: 3200 USD
+
+Hi Agentic Stack,
+We would like to hire you for:
+1) 1 AI Voice Booking Agent to handle inbound appointment calls
+2) 2 Custom API / Webhook Integrations (Google Calendar + HubSpot)
+3) 4 hours of Monthly Support & Maintenance after launch
+
+Please send an itemised proposal with a 10% loyalty discount if possible.

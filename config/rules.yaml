@@ -1,0 +1,8 @@
+agency_name: Agentic Stack
+owner_name: Asif Reduan
+currency: USD
+tax_rate_percent: 10
+max_discount_percent: 15
+quote_validity_days: 14
+payment_terms: "50% upfront, 50% on delivery"
+followup_after_days: 3

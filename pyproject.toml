@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quote-proposal-generator"
+version = "0.1.0"
+description = "Code-based Quote & Proposal Generator with Decimal pricing and strict owner approval"
+requires-python = ">=3.11"
+
+[project.scripts]
+quote-agent = "quote_agent.cli:app"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

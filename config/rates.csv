@@ -1,0 +1,8 @@
+item_id,name,description,unit,unit_price,currency
+RATE-AI-AUDIT,AI Workflow Discovery & Audit,"End-to-end audit of manual processes, tool mapping, and ROI blueprint",project,450.00,USD
+RATE-CRM-AUTO,CRM Automation Pipeline,"Automated lead capture, enrichment, scoring, and CRM sync (HubSpot/Pipedrive/Airtable)",workflow,1200.00,USD
+RATE-SUPPORT-BOT,AI Customer Support Agent,"Docs-grounded customer support chatbot with human handoff and ticket triage",project,1800.00,USD
+RATE-VOICE-AGENT,AI Voice Booking Agent,"Inbound/outbound voice AI agent integrated with Twilio/Vapi and calendar booking",project,2200.00,USD
+RATE-INVOICE-OCR,Invoice & Document Extraction Bot,"Automated PDF/image extraction with deterministic validation and spreadsheet sync",workflow,1400.00,USD
+RATE-INTEGRATION,Custom API / Webhook Integration,"Additional third-party API or webhook connector with retries and logging",integration,350.00,USD
+RATE-SUPPORT-HR,Monthly Support & Maintenance Hour,"Post-launch monitoring, prompt tuning, and bug fixes",hour,85.00,USD
