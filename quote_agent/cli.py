@@ -22,6 +22,7 @@ from quote_agent.stages.price import calculate_price
 from quote_agent.stages.review import approve_latest_version, interactive_review_quote, reject_latest_version
 from quote_agent.stages.send import send_approved_proposal
 from quote_agent.stages.track import check_and_draft_followups, mark_client_replied
+from quote_agent.telegram_bot import run_telegram_listener
 from quote_agent.telegram_notify import discover_chat_id, get_bot_info
 
 app = typer.Typer(
@@ -178,6 +179,13 @@ def telegram_check(base_dir: Optional[Path] = typer.Option(None, help="Project r
             f"No messages received yet. Open @{info.get('username')} in Telegram and tap Start (/start), "
             "then run `telegram-check` again."
         )
+
+
+@app.command("listen-telegram")
+def listen_telegram(base_dir: Optional[Path] = typer.Option(None, help="Project root directory")) -> None:
+    """Start the live Telegram bot listener for @proposalgenaratorbot."""
+    cfg, db, audit = _ctx(base_dir)
+    run_telegram_listener(cfg, db, audit)
 
 
 @app.command()
